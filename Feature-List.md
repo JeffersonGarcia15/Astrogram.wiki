@@ -1,4 +1,4 @@
-[Astrogram](#), is a full stack web application clone of the popular media website, [Instagram](www.instagram.com) that allows users to share profile, posts, location, comments, likes, add friends, and direct message others.
+[Astrogram](#), is a full stack web application clone of the popular media website, [Instagram](https://www.instagram.com) that allows users to share profile, posts, location, comments, likes, add friends, and direct message others.
 
 # 1. User Authentication
 * Future users should be able to sign up.
