@@ -27,5 +27,9 @@
 # Likes
 * Logged in users can like, or dislike, posts and comments.
 
+# Follow
+* Logged in users can follow other users.
+* Logged in users can be followed by other users.
+
 # Search
 * Logged in users can search others by name
