@@ -40,7 +40,7 @@
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
-| user_id | int | not null, foreign key |
+| post_id | int | not null, foreign key |
 | address | string | not null |
 | city | string | not null |
 | state | string | not null |
@@ -48,7 +48,7 @@
 | latitude | string | not null |
 | longitude | string | not null |
 
-* `userId` references `Users` table
+* `post_id` references `Users` table
 
 ## Comments
 | ColumnName | DataType | Details | 
